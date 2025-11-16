@@ -1,0 +1,3 @@
+gene,variant,score,components,rationale
+CFTR,rs113993960,4,sig=3;pheno=1;rarity=0,ClinVar pathogenic; phenotype overlap present; no AF >1%
+SERPINA1,rs28929474,2,sig=2;pheno=0;rarity=0,ClinVar likely pathogenic; no phenotype overlap; no AF >1%
